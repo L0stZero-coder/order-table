@@ -1,0 +1,154 @@
+wye-warehouse/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── Auth/
+│   │   │   ├── DashboardController.php
+│   │   │   ├── OrderController.php
+│   │   │   ├── ShipmentController.php
+│   │   │   ├── ManagerController.php
+│   │   │   ├── UnitController.php
+│   │   │   ├── DispatchPerformanceController.php
+│   │   │   ├── PausedOrderController.php
+│   │   │   ├── CompletedOrderController.php
+│   │   │   └── CancelledOrderController.php
+│   │   │
+│   │   ├── Middleware/
+│   │   │   └── RoleMiddleware.php
+│   │   │
+│   │   └── Requests/
+│   │       ├── StoreOrderRequest.php
+│   │       ├── UpdateOrderRequest.php
+│   │       ├── StoreUnitRequest.php
+│   │       └── StoreManagerRequest.php
+│   │
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Order.php
+│   │   ├── OrderLog.php
+│   │   ├── Shipment.php
+│   │   ├── Unit.php
+│   │   ├── Manager.php
+│   │   ├── Courier.php
+│   │   ├── PauseReason.php
+│   │   ├── OrderStatus.php
+│   │   └── OrderType.php
+│   │
+│   ├── Providers/
+│   └── View/
+│
+├── bootstrap/
+│   └── app.php
+│
+├── config/
+│   ├── app.php
+│   ├── auth.php
+│   ├── database.php
+│   ├── filesystems.php
+│   └── services.php
+│
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   │   ├── 0001_01_01_000000_create_users_table.php
+│   │   ├── xxxx_create_units_table.php
+│   │   ├── xxxx_create_managers_table.php
+│   │   ├── xxxx_create_order_types_table.php
+│   │   ├── xxxx_create_order_statuses_table.php
+│   │   ├── xxxx_create_pause_reasons_table.php
+│   │   ├── xxxx_create_couriers_table.php
+│   │   ├── xxxx_create_orders_table.php
+│   │   ├── xxxx_create_order_logs_table.php
+│   │   ├── xxxx_create_shipments_table.php
+│   │   └── xxxx_create_order_shipment_table.php
+│   │
+│   └── seeders/
+│       ├── DatabaseSeeder.php
+│       └── RoleAndLookupSeeder.php
+│
+├── public/
+│   ├── index.php
+│   ├── favicon.ico
+│   └── storage/
+│
+├── resources/
+│   ├── css/
+│   │   └── app.css
+│   │
+│   ├── js/
+│   │   ├── app.js
+│   │   └── bootstrap.js
+│   │
+│   └── views/
+│       ├── auth/
+│       │   ├── login.blade.php
+│       │   ├── register.blade.php
+│       │   └── forgot-password.blade.php
+│       │
+│       ├── layouts/
+│       │   ├── app.blade.php
+│       │   ├── guest.blade.php
+│       │   └── navigation.blade.php
+│       │
+│       ├── components/
+│       │   ├── application-logo.blade.php
+│       │   ├── danger-button.blade.php
+│       │   └── primary-button.blade.php
+│       │
+│       ├── dashboard.blade.php
+│       │
+│       ├── orders/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   ├── edit.blade.php
+│       │   ├── show.blade.php
+│       │   └── partials/
+│       │       └── form.blade.php
+│       │
+│       ├── shipments/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── show.blade.php
+│       │
+│       ├── managers/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── edit.blade.php
+│       │
+│       ├── units/
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── edit.blade.php
+│       │
+│       ├── reports/
+│       │   └── dispatch-performance.blade.php
+│       │
+│       └── settings/
+│           └── index.blade.php
+│
+├── routes/
+│   ├── web.php
+│   ├── auth.php
+│   └── console.php
+│
+├── storage/
+│   ├── app/
+│   │   ├── private/
+│   │   └── public/
+│   │       └── order-pdfs/
+│   │
+│   ├── framework/
+│   └── logs/
+│
+├── tests/
+│   ├── Feature/
+│   └── Unit/
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── package.json
+├── vite.config.js
+└── README.md
